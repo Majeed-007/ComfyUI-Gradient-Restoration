@@ -1,5 +1,10 @@
 # ComfyUI Gradient Restoration
 
+**Before (left) / After (right)**
+
+<img width="2048" height="1114" alt="gradient-reference" src="https://github.com/user-attachments/assets/8eff95c3-21a2-4a69-8772-1c152fd4f838" />
+
+
 Smooth out blotchy skies, uneven studio backdrops and flicker in AI video. **Gradient Restoration** works on decoded frames, so you can adjust the final look without sampling the video again. It runs on the CPU and needs no extra model weights.
 
 ## Workflow
